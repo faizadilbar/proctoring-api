@@ -1,0 +1,10 @@
+﻿data/
+__pycache__/
+*.pyc
+venv/
+*.png
+*.jpg
+*.jpeg
+reports/
+*.log
+.DS_Store
